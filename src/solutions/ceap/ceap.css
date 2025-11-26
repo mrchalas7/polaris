@@ -1,0 +1,12 @@
+/* Styles ported from the original static CSS to integrate the Chat UI into React */
+.ceap-chat-root *{box-sizing:border-box;font-family:Inter, system-ui, Arial, sans-serif}
+.ceap-chat-root{background:transparent;color:#0b1220;margin:0;padding:12px}
+.ceap-chat-root header h2{color:white;margin:0}
+.ceap-chat-root .muted{color:rgba(255,255,255,0.7);font-size:12px}
+.ceap-chat-root .history{height:260px;overflow:auto;border:1px solid rgba(226,232,240,0.2);padding:12px;background:rgba(255,255,255,0.03);margin-bottom:8px}
+.ceap-chat-root .msg.user{color:#0b72ff;margin-bottom:8px}
+.ceap-chat-root .msg.assistant{color:#e6f7fb;margin-bottom:8px}
+.ceap-chat-root .chat-form{display:flex;gap:8px}
+.ceap-chat-root input#input{flex:1;padding:8px;border-radius:6px;background:transparent;border:1px solid rgba(255,255,255,0.06);color:white}
+.ceap-chat-root select{padding:8px;border-radius:6px;background:transparent;border:1px solid rgba(255,255,255,0.06);color:white}
+.ceap-chat-root button{padding:8px 12px;border-radius:6px;background:linear-gradient(90deg,#00d0ff,#3fb3ff);color:black;font-weight:600}

@@ -1,0 +1,41 @@
+
+> polaris-proxy@0.1.0 start
+> node index.js
+
+Loaded Polaris context from /Users/jaimeadolfochalasminaya/casa/polaris-ecosystem/server/chatbot/contexto_polaris.txt
+Gemini proxy listening on port 5002 (IPv4)
+SerpApi centroid -> united states
+SerpApi centroid -> jamaica
+SerpApi centroid -> jamaica
+[0mGET /api/threats/hybrid [31m502[0m 317.882 ms - 37[0m
+[0mGET /api/threats/cisa [32m200[0m 395.366 ms - 38[0m
+[0mGET /api/threats/latest [0m-[0m - ms - -[0m
+[0mGET /threats/latest [33m404[0m 1.391 ms - 153[0m
+SerpApi centroid -> united states
+SerpApi centroid -> jamaica
+SerpApi centroid -> jamaica
+[0mGET /api/threats/cisa [32m200[0m 125.628 ms - 38[0m
+[0mGET /api/threats/hybrid [31m502[0m 227.728 ms - 37[0m
+[0mGET /api/threats/gdelt [32m200[0m 1737.247 ms - 37660[0m
+[0mGET /api/threats/gdelt [32m200[0m 2668.613 ms - 37660[0m
+[0mGET /api/threats/latest [0m-[0m - ms - -[0m
+[0mPOST /api/chat [32m200[0m 1477.377 ms - 537[0m
+[0mGET /threats/latest [33m404[0m 0.889 ms - 153[0m
+[0mPOST /api/chat [32m200[0m 1798.613 ms - 1155[0m
+SerpApi centroid -> united states
+SerpApi centroid -> jamaica
+SerpApi centroid -> jamaica
+[0mGET /api/threats/hybrid [31m502[0m 214.330 ms - 37[0m
+[0mGET /api/threats/cisa [32m200[0m 293.586 ms - 38[0m
+[0mGET /api/threats/gdelt [32m200[0m 3497.152 ms - 37660[0m
+[0mGET /threats/latest [33m404[0m 0.576 ms - 153[0m
+[0mGET /api/threats/latest [0m-[0m - ms - -[0m
+[0mGET /market-ticker [33m404[0m 0.619 ms - 152[0m
+[0mGET /market-ticker [33m404[0m 1.077 ms - 152[0m
+Using custom context: contexto_ag2.txt
+[0mPOST /api/chat [32m200[0m 5080.631 ms - 7036[0m
+Using custom context: contexto_cij.txt
+[0mPOST /api/chat [32m200[0m 6943.343 ms - 9703[0m
+[0mGET /api/threats/serp [32m200[0m 153789.443 ms - 10077[0m
+[0mGET /api/threats/serp [32m200[0m 179172.959 ms - 10077[0m
+[0mGET /api/threats/serp [32m200[0m 176329.604 ms - 10077[0m

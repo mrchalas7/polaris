@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Polaris — Chat</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <main id="app">
+    <header>
+      <h1>Polaris — Asistente Institucional</h1>
+      <p>Versión local del chatbot. Interfaz original del usuario.</p>
+    </header>
+    <section id="chat">
+      <div id="history"></div>
+      <form id="chat-form">
+        <input id="input" placeholder="Escribe tu pregunta" />
+        <select id="dominio">
+          <option>Biotecnología</option>
+          <option>Ciberseguridad</option>
+          <option>Amenazas híbridas</option>
+        </select>
+        <button>Enviar</button>
+      </form>
+    </section>
+    <footer>
+      <small>BUILD_VERSION: {{ BUILD_VERSION }}</small>
+    </footer>
+  </main>
+  <script src="/static/script.js"></script>
+</body>
+</html>

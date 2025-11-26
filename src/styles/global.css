@@ -1,0 +1,301 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background: linear-gradient(180deg, #071225 0%, #0b2032 60%);
+  min-height: 100vh;
+  position: relative;
+  /* overflow: hidden; Removed to allow scrolling on landing page */
+  color: #e6eef9;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Import Inter variable from Google Fonts for a premium institutional look */
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,600;0,700;1,400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap');
+
+:root{
+  --polaris-900: #071225;
+  --polaris-800: #0b2032;
+  --polaris-glass: rgba(255,255,255,0.03);
+  --polaris-accent: #2b7cff; /* muted institutional blue */
+  --polaris-accent-2: #1f6fbf;
+}
+
+/* Aurora background + subtle starfield (wireframe-first) */
+/* Subtle, non-distracting background for an institutional look */
+body::before{
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(1200px 360px at 10% 20%, rgba(47,103,160,0.03), transparent 8%);
+  pointer-events: none;
+  filter: blur(8px) saturate(90%);
+  z-index: 0;
+}
+
+/* Glass utility for components */
+.glass{
+  background: rgba(255,255,255,0.02);
+  backdrop-filter: blur(4px) saturate(85%);
+  -webkit-backdrop-filter: blur(4px) saturate(85%);
+  border-radius: 6px;
+  border: 1px solid rgba(255,255,255,0.03);
+}
+
+/* Institutional typography adjustments */
+body, input, button, select, textarea { font-family: Inter, Roboto, system-ui, -apple-system, 'Segoe UI', Arial; }
+
+/* Typographic tuning */
+body{ font-feature-settings: "ss01" on; font-variation-settings: 'wght' 400 }
+.chat-title{ letter-spacing: -0.02em }
+.markdown-body{ color: #dfeeff; font-size: 15px; line-height:1.6 }
+.markdown-body a{ color: var(--polaris-accent); text-decoration: underline }
+
+.btn-institutional{ background: transparent; color: #e6eef9; border: 1px solid rgba(255,255,255,0.06); padding: 8px 12px; border-radius: 6px }
+.btn-accent{ background: var(--polaris-accent); color: white; border-radius: 6px; padding: 8px 12px }
+.muted-link{ color: #a6c1ff }
+
+/* Tone down bright neon blues to a calmer institutional palette */
+:root{
+  --polaris-accent: #2b6cb0;
+  --polaris-accent-2: #1f4f80;
+}
+
+/* Extended theme tokens for a premium institutional palette */
+:root{
+  --polaris-bg-0: #071225;
+  --polaris-bg-1: #0b2032;
+  --polaris-surface: rgba(255,255,255,0.03);
+  --polaris-surface-2: rgba(255,255,255,0.02);
+  --polaris-muted: #9fb7db;
+  --polaris-success: #3ddc84;
+  --polaris-warning: #f0b429;
+  --polaris-danger: #e06363;
+  --polaris-glass-strong: rgba(255,255,255,0.035);
+}
+
+/* Wrapper shell — kept minimal to preserve original look */
+.chat-shell{ max-width:980px; margin: 28px auto; padding: 18px; }
+
+
+/* scrollbar styling for the history area (polished + subtle) */
+.chat-history::-webkit-scrollbar{ width:8px }
+.chat-history::-webkit-scrollbar-thumb{ background: linear-gradient(180deg, rgba(43,108,176,0.10), rgba(31,79,128,0.06)); border-radius:999px; transition: background .18s ease, opacity .18s ease; opacity:0.9 }
+.chat-history::-webkit-scrollbar-track{ background: transparent }
+.chat-history{ scrollbar-width: thin; scrollbar-color: rgba(43,108,176,0.12) transparent }
+
+/* refined spacing */
+.chat-header{ gap:14px; padding:14px 18px }
+.chat-title{ font-size:16px }
+
+/* avatar decorative animation */
+@keyframes avatarFloat{ 0%{ transform: translateY(0) } 50%{ transform: translateY(-4px) } 100%{ transform: translateY(0) } }
+.avatar.animated{ animation: avatarFloat 8s ease-in-out infinite }
+
+/* subtle radial highlight behind chat container for premium depth */
+.chat-container::after{ content: ''; position: absolute; width:360px; height:160px; right: 20px; top: -14px; background: radial-gradient(closest-side, rgba(43,92,140,0.06), transparent 40%); filter: blur(18px) saturate(105%); pointer-events: none; z-index:0; opacity:0.9 }
+
+/* Chat specific styles */
+.chat-container{ display:flex; flex-direction:column; height:100%; background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01)); border-radius:12px; border:1px solid rgba(255,255,255,0.04); box-shadow: 0 6px 24px rgba(2,6,23,0.6); overflow:hidden; position:relative }
+.chat-header{ display:flex; align-items:center; gap:12px; padding:12px 16px; background:linear-gradient(90deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01)); border-bottom:1px solid rgba(255,255,255,0.03) }
+.chat-title{ font-weight:600; font-size:15px; color: #eaf2ff }
+.mode-badge{ font-size:12px; padding:6px 8px; border-radius:999px; background: rgba(43,108,176,0.12); color: var(--polaris-accent); border:1px solid rgba(43,108,176,0.08) }
+.chat-header .avatar{ width:36px; height:36px; border-radius:8px; background:linear-gradient(135deg,var(--polaris-accent),var(--polaris-accent-2)); display:flex; align-items:center; justify-content:center; color:white; font-weight:700 }
+.chat-actions{ margin-left:auto; display:flex; gap:8px; align-items:center }
+
+.chat-history{ flex:1; overflow:auto; padding:20px; padding-top:18px; padding-bottom:96px; display:flex; flex-direction:column; gap:12px; background: linear-gradient(180deg, transparent, rgba(0,0,0,0.02)); scrollbar-gutter: stable; z-index:1 }
+.chat-bubble{ max-width:78%; padding:12px 14px; border-radius:12px; line-height:1.35; box-shadow: 0 6px 18px rgba(2,6,23,0.45); animation: fadeInUp .18s ease both; position:relative; z-index:2; transition: transform .16s ease, box-shadow .18s ease; word-break:break-word; box-sizing:border-box }
+.chat-bubble.assistant{ background: linear-gradient(180deg, rgba(255,255,255,0.04), rgba(255,255,255,0.02)); color: #eaf2ff; border:1px solid rgba(255,255,255,0.03); border-top-left-radius:4px }
+.chat-bubble.user{ margin-left:auto; background: linear-gradient(180deg, rgba(43,108,176,0.14), rgba(43,108,176,0.06)); color: white; border: 1px solid rgba(43,108,176,0.14); border-top-right-radius:4px }
+.chat-bubble .timestamp{ display:block; font-size:11px; color: rgba(234,242,255,0.6); margin-top:6px }
+
+.chat-input-row{ display:flex; gap:12px; padding:18px 20px; align-items:center; border-top:1px solid rgba(255,255,255,0.03); background:linear-gradient(180deg, rgba(6,18,30,0.06), rgba(6,18,30,0.02)); position:sticky; bottom:0; z-index:4 }
+.chat-input{ flex:1; padding:14px 18px; border-radius:999px; background: rgba(255,255,255,0.03); color: white; border:1px solid rgba(255,255,255,0.04); outline:none; box-shadow: inset 0 1px 0 rgba(255,255,255,0.02) }
+.send-button{ width:54px; height:54px; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; background:linear-gradient(180deg,var(--polaris-accent),#1c5aa1); color:white; box-shadow: 0 14px 36px rgba(28,90,161,0.28); border:none; transform: translateZ(0); transition: transform .12s ease, box-shadow .18s ease }
+.send-button:hover{ transform: translateY(-3px) scale(1.02); box-shadow: 0 22px 48px rgba(28,90,161,0.32) }
+.ghost-button{ background:transparent; border:1px solid rgba(255,255,255,0.04); color:#cfe3ff; padding:8px 10px; border-radius:8px }
+
+/* Right aside helpers */
+.right-aside{ background: linear-gradient(180deg, rgba(255,255,255,0.01), rgba(255,255,255,0.00)); }
+.right-aside h4{ color: #eaf2ff }
+.right-aside p{ margin: 0 }
+
+.module-btn{ display:block; width:100%; text-align:left; padding:10px 12px; border-radius:8px; background: rgba(255,255,255,0.02); color: #dfeeff; border:1px solid rgba(255,255,255,0.03); }
+.module-btn.primary{ background: linear-gradient(180deg,var(--polaris-accent),var(--polaris-accent-2)); color:white; border:none }
+.module-btn:not(.primary):hover{ background: rgba(255,255,255,0.03) }
+
+/* Ensure the aside doesn't visually overpower the chat; subtle divider */
+.right-aside{ border-left: 1px solid rgba(255,255,255,0.03); box-shadow: inset 6px 0 24px rgba(2,6,23,0.12); padding-bottom:32px }
+
+/* Collapsed aside control */
+.aside-collapsed{ width:40px; display:flex; align-items:flex-start; justify-content:center }
+.aside-collapsed button{ border-radius:8px; padding:6px 8px }
+
+@keyframes fadeInUp{ from{ opacity:0; transform: translateY(6px) } to{ opacity:1; transform: translateY(0) } }
+
+/* Responsive tweaks */
+@media (max-width:640px){
+  .chat-bubble{ max-width:92% }
+  .chat-header .avatar{ width:32px; height:32px }
+}
+
+/* Advanced micro-interactions and animations */
+@keyframes backgroundFloat{
+  0%{ transform: translateY(0px) }
+  50%{ transform: translateY(-6px) }
+  100%{ transform: translateY(0px) }
+}
+body::before{ animation: backgroundFloat 12s ease-in-out infinite }
+
+.typing-dots{ display:inline-flex; gap:6px; align-items:center }
+.typing-dots span{ width:8px; height:8px; background: rgba(255,255,255,0.18); border-radius:999px; display:inline-block; transform: translateY(0); animation: typingBounce 1s infinite ease-in-out }
+.typing-dots span:nth-child(2){ animation-delay: 0.12s }
+.typing-dots span:nth-child(3){ animation-delay: 0.24s }
+@keyframes typingBounce{ 0%{ transform: translateY(0); opacity:0.6 } 50%{ transform: translateY(-6px); opacity:1 } 100%{ transform: translateY(0); opacity:0.6 } }
+
+.chat-bubble.typing{ background: linear-gradient(90deg, rgba(255,255,255,0.03), rgba(255,255,255,0.02)); border-style:dashed; border-color: rgba(255,255,255,0.03) }
+
+.send-button{ transition: transform .12s ease, box-shadow .12s ease }
+.send-button:active{ transform: translateY(2px) scale(0.99); box-shadow: 0 6px 16px rgba(31,79,128,0.16) }
+.send-button[disabled]{ opacity:0.7; transform:none }
+
+.chat-input:focus{ box-shadow: 0 6px 20px rgba(43,108,176,0.06); border-color: rgba(43,108,176,0.18); outline:none }
+
+.avatar svg{ display:block }
+.avatar{ transition: transform .18s cubic-bezier(.2,.9,.2,1), box-shadow .18s ease }
+.avatar:hover{ transform: translateY(-2px) scale(1.02); box-shadow: 0 10px 30px rgba(15,45,80,0.25) }
+
+/* subtle focus ring for keyboard users */
+button:focus, .chat-input:focus, select:focus{ outline: 3px solid rgba(43,108,176,0.12); outline-offset: 2px }
+
+/* accessible visually-hidden helper */
+.sr-only{ position:absolute !important; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0 }
+
+/* polished micro-animations for header */
+.chat-header{ transform-origin: top left; transition: transform .22s cubic-bezier(.2,.9,.2,1), box-shadow .22s ease }
+.chat-header:hover{ transform: translateY(-3px); box-shadow: 0 8px 28px rgba(2,6,23,0.45) }
+
+/* small shimmer for assistant bubble when new */
+.chat-bubble.assistant::after{ content: ''; position: absolute; pointer-events:none; inset:0; border-radius:14px; background: linear-gradient(90deg, rgba(255,255,255,0.00), rgba(255,255,255,0.02), rgba(255,255,255,0.00)); transform: translateX(-120%); animation: shimmer 1.1s ease 0.14s forwards; z-index:1; opacity:0.9 }
+@keyframes shimmer{ to{ transform: translateX(120%) } }
+
+/* ensure chat-bubble positioned relative for shimmer */
+.chat-bubble{ position:relative }
+
+/* Threats map aside styles */
+.threats-aside{display:flex;flex-direction:column;height:520px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-radius:8px;overflow:hidden}
+.threats-controls{padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.04);display:flex;flex-direction:column;gap:8px}
+.threats-title{font-weight:700}
+.threats-buttons{display:flex;flex-wrap:wrap;gap:8px}
+.map-container{height:380px;border-radius:6px;overflow:hidden}
+.threats-legend{display:flex;gap:12px;padding:8px 12px;font-size:13px;color:var(--polaris-200);align-items:center}
+.dot{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px}
+.dot.bio{background:#1f8fff}
+.dot.cyber{background:#ff7a59}
+.dot.hybrid{background:#ffd35f}
+.btn{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--polaris-100);padding:6px 8px;border-radius:6px;cursor:pointer}
+.btn.primary{background:linear-gradient(90deg,#3b82f6,#06b6d4);border:none;color:white}
+.ghost-button{background:transparent;border:none;color:var(--polaris-200);padding:6px 8px;cursor:pointer}
+
+/* small variant for compact buttons in aside */
+.btn.small{padding:6px 8px;font-size:13px;border-radius:6px}
+
+.feed-badge{padding:6px 10px;border-radius:999px;font-weight:600;font-size:13px}
+.feed-badge.simulado{background:rgba(255,255,255,0.03);color:var(--polaris-muted);border:1px solid rgba(255,255,255,0.03)}
+.feed-badge.conectado{background:linear-gradient(90deg,#16a34a,#4ade80);color:black}
+
+/* Markdown Typography Improvements */
+.markdown-body {
+  color: #e2e8f0;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.markdown-body p {
+  margin-bottom: 1.25rem;
+}
+
+.markdown-body strong {
+  color: #34d399; /* Emerald 400 */
+  font-weight: 700;
+  text-shadow: 0 0 10px rgba(52, 211, 153, 0.2);
+}
+
+.markdown-body em {
+  color: #94a3b8;
+  font-style: italic;
+}
+
+.markdown-body h1, 
+.markdown-body h2, 
+.markdown-body h3 {
+  color: #f8fafc;
+  font-weight: 700;
+  margin-top: 1.5rem;
+  margin-bottom: 0.75rem;
+  letter-spacing: -0.02em;
+}
+
+.markdown-body h3 {
+  font-size: 1.1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #6ee7b7; /* Emerald 300 */
+  border-bottom: 1px solid rgba(110, 231, 183, 0.2);
+  padding-bottom: 0.25rem;
+  display: inline-block;
+}
+
+.markdown-body ul {
+  list-style-type: none;
+  padding-left: 0;
+  margin-bottom: 1.25rem;
+}
+
+.markdown-body li {
+  position: relative;
+  padding-left: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.markdown-body li::before {
+  content: "›";
+  position: absolute;
+  left: 0;
+  color: #34d399;
+  font-weight: bold;
+}
+
+.markdown-body code {
+  background: rgba(15, 23, 42, 0.5);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 0.1rem 0.3rem;
+  border-radius: 0.25rem;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.9em;
+  color: #e2e8f0;
+}
+
+.markdown-body pre {
+  background: #0f172a;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  overflow-x: auto;
+  margin-bottom: 1.25rem;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.markdown-body blockquote {
+  border-left: 3px solid #34d399;
+  padding-left: 1rem;
+  margin-left: 0;
+  margin-bottom: 1.25rem;
+  color: #94a3b8;
+  font-style: italic;
+  background: rgba(52, 211, 153, 0.05);
+  padding: 0.75rem 1rem;
+  border-radius: 0 0.5rem 0.5rem 0;
+}

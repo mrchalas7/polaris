@@ -1,0 +1,4198 @@
+{
+  "MEX": {
+    "country": "MEX",
+    "latest": {
+      "date": "2020",
+      "value": 51128000
+    },
+    "raw": [
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "MX",
+          "value": "Mexico"
+        },
+        "countryiso3code": "MEX",
+        "date": "2024",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "MX",
+          "value": "Mexico"
+        },
+        "countryiso3code": "MEX",
+        "date": "2023",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "MX",
+          "value": "Mexico"
+        },
+        "countryiso3code": "MEX",
+        "date": "2022",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "MX",
+          "value": "Mexico"
+        },
+        "countryiso3code": "MEX",
+        "date": "2021",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "MX",
+          "value": "Mexico"
+        },
+        "countryiso3code": "MEX",
+        "date": "2020",
+        "value": 51128000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "MX",
+          "value": "Mexico"
+        },
+        "countryiso3code": "MEX",
+        "date": "2019",
+        "value": 97406000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "MX",
+          "value": "Mexico"
+        },
+        "countryiso3code": "MEX",
+        "date": "2018",
+        "value": 96497000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "MX",
+          "value": "Mexico"
+        },
+        "countryiso3code": "MEX",
+        "date": "2017",
+        "value": 99349000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "MX",
+          "value": "Mexico"
+        },
+        "countryiso3code": "MEX",
+        "date": "2016",
+        "value": 94853000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "MX",
+          "value": "Mexico"
+        },
+        "countryiso3code": "MEX",
+        "date": "2015",
+        "value": 87129000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "MX",
+          "value": "Mexico"
+        },
+        "countryiso3code": "MEX",
+        "date": "2014",
+        "value": 81042000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "MX",
+          "value": "Mexico"
+        },
+        "countryiso3code": "MEX",
+        "date": "2013",
+        "value": 78100000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "MX",
+          "value": "Mexico"
+        },
+        "countryiso3code": "MEX",
+        "date": "2012",
+        "value": 76749000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "MX",
+          "value": "Mexico"
+        },
+        "countryiso3code": "MEX",
+        "date": "2011",
+        "value": 75732000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "MX",
+          "value": "Mexico"
+        },
+        "countryiso3code": "MEX",
+        "date": "2010",
+        "value": 81953000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "MX",
+          "value": "Mexico"
+        },
+        "countryiso3code": "MEX",
+        "date": "2009",
+        "value": 88044000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "MX",
+          "value": "Mexico"
+        },
+        "countryiso3code": "MEX",
+        "date": "2008",
+        "value": 92948000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "MX",
+          "value": "Mexico"
+        },
+        "countryiso3code": "MEX",
+        "date": "2007",
+        "value": 93582000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "MX",
+          "value": "Mexico"
+        },
+        "countryiso3code": "MEX",
+        "date": "2006",
+        "value": 97701000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "MX",
+          "value": "Mexico"
+        },
+        "countryiso3code": "MEX",
+        "date": "2005",
+        "value": 103146000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "MX",
+          "value": "Mexico"
+        },
+        "countryiso3code": "MEX",
+        "date": "2004",
+        "value": 99250000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "MX",
+          "value": "Mexico"
+        },
+        "countryiso3code": "MEX",
+        "date": "2003",
+        "value": 92330000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "MX",
+          "value": "Mexico"
+        },
+        "countryiso3code": "MEX",
+        "date": "2002",
+        "value": 100153000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "MX",
+          "value": "Mexico"
+        },
+        "countryiso3code": "MEX",
+        "date": "2001",
+        "value": 100718000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "MX",
+          "value": "Mexico"
+        },
+        "countryiso3code": "MEX",
+        "date": "2000",
+        "value": 105673000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "MX",
+          "value": "Mexico"
+        },
+        "countryiso3code": "MEX",
+        "date": "1999",
+        "value": 99869000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "MX",
+          "value": "Mexico"
+        },
+        "countryiso3code": "MEX",
+        "date": "1998",
+        "value": 95214000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "MX",
+          "value": "Mexico"
+        },
+        "countryiso3code": "MEX",
+        "date": "1997",
+        "value": 92915000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "MX",
+          "value": "Mexico"
+        },
+        "countryiso3code": "MEX",
+        "date": "1996",
+        "value": 90394000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "MX",
+          "value": "Mexico"
+        },
+        "countryiso3code": "MEX",
+        "date": "1995",
+        "value": 85446000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "MX",
+          "value": "Mexico"
+        },
+        "countryiso3code": "MEX",
+        "date": "1994",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "MX",
+          "value": "Mexico"
+        },
+        "countryiso3code": "MEX",
+        "date": "1993",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "MX",
+          "value": "Mexico"
+        },
+        "countryiso3code": "MEX",
+        "date": "1992",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "MX",
+          "value": "Mexico"
+        },
+        "countryiso3code": "MEX",
+        "date": "1991",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "MX",
+          "value": "Mexico"
+        },
+        "countryiso3code": "MEX",
+        "date": "1990",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "MX",
+          "value": "Mexico"
+        },
+        "countryiso3code": "MEX",
+        "date": "1989",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "MX",
+          "value": "Mexico"
+        },
+        "countryiso3code": "MEX",
+        "date": "1988",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "MX",
+          "value": "Mexico"
+        },
+        "countryiso3code": "MEX",
+        "date": "1987",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "MX",
+          "value": "Mexico"
+        },
+        "countryiso3code": "MEX",
+        "date": "1986",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "MX",
+          "value": "Mexico"
+        },
+        "countryiso3code": "MEX",
+        "date": "1985",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "MX",
+          "value": "Mexico"
+        },
+        "countryiso3code": "MEX",
+        "date": "1984",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "MX",
+          "value": "Mexico"
+        },
+        "countryiso3code": "MEX",
+        "date": "1983",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "MX",
+          "value": "Mexico"
+        },
+        "countryiso3code": "MEX",
+        "date": "1982",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "MX",
+          "value": "Mexico"
+        },
+        "countryiso3code": "MEX",
+        "date": "1981",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "MX",
+          "value": "Mexico"
+        },
+        "countryiso3code": "MEX",
+        "date": "1980",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "MX",
+          "value": "Mexico"
+        },
+        "countryiso3code": "MEX",
+        "date": "1979",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "MX",
+          "value": "Mexico"
+        },
+        "countryiso3code": "MEX",
+        "date": "1978",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "MX",
+          "value": "Mexico"
+        },
+        "countryiso3code": "MEX",
+        "date": "1977",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "MX",
+          "value": "Mexico"
+        },
+        "countryiso3code": "MEX",
+        "date": "1976",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "MX",
+          "value": "Mexico"
+        },
+        "countryiso3code": "MEX",
+        "date": "1975",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "MX",
+          "value": "Mexico"
+        },
+        "countryiso3code": "MEX",
+        "date": "1974",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "MX",
+          "value": "Mexico"
+        },
+        "countryiso3code": "MEX",
+        "date": "1973",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "MX",
+          "value": "Mexico"
+        },
+        "countryiso3code": "MEX",
+        "date": "1972",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "MX",
+          "value": "Mexico"
+        },
+        "countryiso3code": "MEX",
+        "date": "1971",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "MX",
+          "value": "Mexico"
+        },
+        "countryiso3code": "MEX",
+        "date": "1970",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "MX",
+          "value": "Mexico"
+        },
+        "countryiso3code": "MEX",
+        "date": "1969",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "MX",
+          "value": "Mexico"
+        },
+        "countryiso3code": "MEX",
+        "date": "1968",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "MX",
+          "value": "Mexico"
+        },
+        "countryiso3code": "MEX",
+        "date": "1967",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "MX",
+          "value": "Mexico"
+        },
+        "countryiso3code": "MEX",
+        "date": "1966",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "MX",
+          "value": "Mexico"
+        },
+        "countryiso3code": "MEX",
+        "date": "1965",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "MX",
+          "value": "Mexico"
+        },
+        "countryiso3code": "MEX",
+        "date": "1964",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "MX",
+          "value": "Mexico"
+        },
+        "countryiso3code": "MEX",
+        "date": "1963",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "MX",
+          "value": "Mexico"
+        },
+        "countryiso3code": "MEX",
+        "date": "1962",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "MX",
+          "value": "Mexico"
+        },
+        "countryiso3code": "MEX",
+        "date": "1961",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "MX",
+          "value": "Mexico"
+        },
+        "countryiso3code": "MEX",
+        "date": "1960",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      }
+    ]
+  },
+  "JAM": {
+    "country": "JAM",
+    "latest": {
+      "date": "2020",
+      "value": 1329699.95117188
+    },
+    "raw": [
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "JM",
+          "value": "Jamaica"
+        },
+        "countryiso3code": "JAM",
+        "date": "2024",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "JM",
+          "value": "Jamaica"
+        },
+        "countryiso3code": "JAM",
+        "date": "2023",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "JM",
+          "value": "Jamaica"
+        },
+        "countryiso3code": "JAM",
+        "date": "2022",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "JM",
+          "value": "Jamaica"
+        },
+        "countryiso3code": "JAM",
+        "date": "2021",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "JM",
+          "value": "Jamaica"
+        },
+        "countryiso3code": "JAM",
+        "date": "2020",
+        "value": 1329699.95117188,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "JM",
+          "value": "Jamaica"
+        },
+        "countryiso3code": "JAM",
+        "date": "2019",
+        "value": 4233000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "JM",
+          "value": "Jamaica"
+        },
+        "countryiso3code": "JAM",
+        "date": "2018",
+        "value": 4319000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "JM",
+          "value": "Jamaica"
+        },
+        "countryiso3code": "JAM",
+        "date": "2017",
+        "value": 4276000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "JM",
+          "value": "Jamaica"
+        },
+        "countryiso3code": "JAM",
+        "date": "2016",
+        "value": 3837000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "JM",
+          "value": "Jamaica"
+        },
+        "countryiso3code": "JAM",
+        "date": "2015",
+        "value": 3692000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "JM",
+          "value": "Jamaica"
+        },
+        "countryiso3code": "JAM",
+        "date": "2014",
+        "value": 3504000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "JM",
+          "value": "Jamaica"
+        },
+        "countryiso3code": "JAM",
+        "date": "2013",
+        "value": 3274000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "JM",
+          "value": "Jamaica"
+        },
+        "countryiso3code": "JAM",
+        "date": "2012",
+        "value": 3306000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "JM",
+          "value": "Jamaica"
+        },
+        "countryiso3code": "JAM",
+        "date": "2011",
+        "value": 3077000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "JM",
+          "value": "Jamaica"
+        },
+        "countryiso3code": "JAM",
+        "date": "2010",
+        "value": 2832000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "JM",
+          "value": "Jamaica"
+        },
+        "countryiso3code": "JAM",
+        "date": "2009",
+        "value": 2753000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "JM",
+          "value": "Jamaica"
+        },
+        "countryiso3code": "JAM",
+        "date": "2008",
+        "value": 2859000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "JM",
+          "value": "Jamaica"
+        },
+        "countryiso3code": "JAM",
+        "date": "2007",
+        "value": 2880000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "JM",
+          "value": "Jamaica"
+        },
+        "countryiso3code": "JAM",
+        "date": "2006",
+        "value": 3016000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "JM",
+          "value": "Jamaica"
+        },
+        "countryiso3code": "JAM",
+        "date": "2005",
+        "value": 2615000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "JM",
+          "value": "Jamaica"
+        },
+        "countryiso3code": "JAM",
+        "date": "2004",
+        "value": 2515000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "JM",
+          "value": "Jamaica"
+        },
+        "countryiso3code": "JAM",
+        "date": "2003",
+        "value": 2483000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "JM",
+          "value": "Jamaica"
+        },
+        "countryiso3code": "JAM",
+        "date": "2002",
+        "value": 2131000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "JM",
+          "value": "Jamaica"
+        },
+        "countryiso3code": "JAM",
+        "date": "2001",
+        "value": 2117000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "JM",
+          "value": "Jamaica"
+        },
+        "countryiso3code": "JAM",
+        "date": "2000",
+        "value": 2230000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "JM",
+          "value": "Jamaica"
+        },
+        "countryiso3code": "JAM",
+        "date": "1999",
+        "value": 2013000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "JM",
+          "value": "Jamaica"
+        },
+        "countryiso3code": "JAM",
+        "date": "1998",
+        "value": 1899000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "JM",
+          "value": "Jamaica"
+        },
+        "countryiso3code": "JAM",
+        "date": "1997",
+        "value": 1904000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "JM",
+          "value": "Jamaica"
+        },
+        "countryiso3code": "JAM",
+        "date": "1996",
+        "value": 1821000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "JM",
+          "value": "Jamaica"
+        },
+        "countryiso3code": "JAM",
+        "date": "1995",
+        "value": 1752000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "JM",
+          "value": "Jamaica"
+        },
+        "countryiso3code": "JAM",
+        "date": "1994",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "JM",
+          "value": "Jamaica"
+        },
+        "countryiso3code": "JAM",
+        "date": "1993",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "JM",
+          "value": "Jamaica"
+        },
+        "countryiso3code": "JAM",
+        "date": "1992",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "JM",
+          "value": "Jamaica"
+        },
+        "countryiso3code": "JAM",
+        "date": "1991",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "JM",
+          "value": "Jamaica"
+        },
+        "countryiso3code": "JAM",
+        "date": "1990",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "JM",
+          "value": "Jamaica"
+        },
+        "countryiso3code": "JAM",
+        "date": "1989",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "JM",
+          "value": "Jamaica"
+        },
+        "countryiso3code": "JAM",
+        "date": "1988",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "JM",
+          "value": "Jamaica"
+        },
+        "countryiso3code": "JAM",
+        "date": "1987",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "JM",
+          "value": "Jamaica"
+        },
+        "countryiso3code": "JAM",
+        "date": "1986",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "JM",
+          "value": "Jamaica"
+        },
+        "countryiso3code": "JAM",
+        "date": "1985",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "JM",
+          "value": "Jamaica"
+        },
+        "countryiso3code": "JAM",
+        "date": "1984",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "JM",
+          "value": "Jamaica"
+        },
+        "countryiso3code": "JAM",
+        "date": "1983",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "JM",
+          "value": "Jamaica"
+        },
+        "countryiso3code": "JAM",
+        "date": "1982",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "JM",
+          "value": "Jamaica"
+        },
+        "countryiso3code": "JAM",
+        "date": "1981",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "JM",
+          "value": "Jamaica"
+        },
+        "countryiso3code": "JAM",
+        "date": "1980",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "JM",
+          "value": "Jamaica"
+        },
+        "countryiso3code": "JAM",
+        "date": "1979",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "JM",
+          "value": "Jamaica"
+        },
+        "countryiso3code": "JAM",
+        "date": "1978",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "JM",
+          "value": "Jamaica"
+        },
+        "countryiso3code": "JAM",
+        "date": "1977",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "JM",
+          "value": "Jamaica"
+        },
+        "countryiso3code": "JAM",
+        "date": "1976",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "JM",
+          "value": "Jamaica"
+        },
+        "countryiso3code": "JAM",
+        "date": "1975",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "JM",
+          "value": "Jamaica"
+        },
+        "countryiso3code": "JAM",
+        "date": "1974",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "JM",
+          "value": "Jamaica"
+        },
+        "countryiso3code": "JAM",
+        "date": "1973",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "JM",
+          "value": "Jamaica"
+        },
+        "countryiso3code": "JAM",
+        "date": "1972",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "JM",
+          "value": "Jamaica"
+        },
+        "countryiso3code": "JAM",
+        "date": "1971",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "JM",
+          "value": "Jamaica"
+        },
+        "countryiso3code": "JAM",
+        "date": "1970",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "JM",
+          "value": "Jamaica"
+        },
+        "countryiso3code": "JAM",
+        "date": "1969",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "JM",
+          "value": "Jamaica"
+        },
+        "countryiso3code": "JAM",
+        "date": "1968",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "JM",
+          "value": "Jamaica"
+        },
+        "countryiso3code": "JAM",
+        "date": "1967",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "JM",
+          "value": "Jamaica"
+        },
+        "countryiso3code": "JAM",
+        "date": "1966",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "JM",
+          "value": "Jamaica"
+        },
+        "countryiso3code": "JAM",
+        "date": "1965",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "JM",
+          "value": "Jamaica"
+        },
+        "countryiso3code": "JAM",
+        "date": "1964",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "JM",
+          "value": "Jamaica"
+        },
+        "countryiso3code": "JAM",
+        "date": "1963",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "JM",
+          "value": "Jamaica"
+        },
+        "countryiso3code": "JAM",
+        "date": "1962",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "JM",
+          "value": "Jamaica"
+        },
+        "countryiso3code": "JAM",
+        "date": "1961",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "JM",
+          "value": "Jamaica"
+        },
+        "countryiso3code": "JAM",
+        "date": "1960",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      }
+    ]
+  },
+  "FRA": {
+    "country": "FRA",
+    "latest": {
+      "date": "2020",
+      "value": 117109000
+    },
+    "raw": [
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "FR",
+          "value": "France"
+        },
+        "countryiso3code": "FRA",
+        "date": "2024",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "FR",
+          "value": "France"
+        },
+        "countryiso3code": "FRA",
+        "date": "2023",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "FR",
+          "value": "France"
+        },
+        "countryiso3code": "FRA",
+        "date": "2022",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "FR",
+          "value": "France"
+        },
+        "countryiso3code": "FRA",
+        "date": "2021",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "FR",
+          "value": "France"
+        },
+        "countryiso3code": "FRA",
+        "date": "2020",
+        "value": 117109000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "FR",
+          "value": "France"
+        },
+        "countryiso3code": "FRA",
+        "date": "2019",
+        "value": 217877000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "FR",
+          "value": "France"
+        },
+        "countryiso3code": "FRA",
+        "date": "2018",
+        "value": 211998000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "FR",
+          "value": "France"
+        },
+        "countryiso3code": "FRA",
+        "date": "2017",
+        "value": 207274000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "FR",
+          "value": "France"
+        },
+        "countryiso3code": "FRA",
+        "date": "2016",
+        "value": 203042000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "FR",
+          "value": "France"
+        },
+        "countryiso3code": "FRA",
+        "date": "2015",
+        "value": 203302000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "FR",
+          "value": "France"
+        },
+        "countryiso3code": "FRA",
+        "date": "2014",
+        "value": 206599000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "FR",
+          "value": "France"
+        },
+        "countryiso3code": "FRA",
+        "date": "2013",
+        "value": 204410000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "FR",
+          "value": "France"
+        },
+        "countryiso3code": "FRA",
+        "date": "2012",
+        "value": 197522000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "FR",
+          "value": "France"
+        },
+        "countryiso3code": "FRA",
+        "date": "2011",
+        "value": 196595000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "FR",
+          "value": "France"
+        },
+        "countryiso3code": "FRA",
+        "date": "2010",
+        "value": 189826000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "FR",
+          "value": "France"
+        },
+        "countryiso3code": "FRA",
+        "date": "2009",
+        "value": 192369000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "FR",
+          "value": "France"
+        },
+        "countryiso3code": "FRA",
+        "date": "2008",
+        "value": 193571000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "FR",
+          "value": "France"
+        },
+        "countryiso3code": "FRA",
+        "date": "2007",
+        "value": 193319000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "FR",
+          "value": "France"
+        },
+        "countryiso3code": "FRA",
+        "date": "2006",
+        "value": 193882000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "FR",
+          "value": "France"
+        },
+        "countryiso3code": "FRA",
+        "date": "2005",
+        "value": 185829000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "FR",
+          "value": "France"
+        },
+        "countryiso3code": "FRA",
+        "date": "2004",
+        "value": 190282000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "FR",
+          "value": "France"
+        },
+        "countryiso3code": "FRA",
+        "date": "2003",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "FR",
+          "value": "France"
+        },
+        "countryiso3code": "FRA",
+        "date": "2002",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "FR",
+          "value": "France"
+        },
+        "countryiso3code": "FRA",
+        "date": "2001",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "FR",
+          "value": "France"
+        },
+        "countryiso3code": "FRA",
+        "date": "2000",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "FR",
+          "value": "France"
+        },
+        "countryiso3code": "FRA",
+        "date": "1999",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "FR",
+          "value": "France"
+        },
+        "countryiso3code": "FRA",
+        "date": "1998",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "FR",
+          "value": "France"
+        },
+        "countryiso3code": "FRA",
+        "date": "1997",
+        "value": 157551000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "FR",
+          "value": "France"
+        },
+        "countryiso3code": "FRA",
+        "date": "1996",
+        "value": 148263000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "FR",
+          "value": "France"
+        },
+        "countryiso3code": "FRA",
+        "date": "1995",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "FR",
+          "value": "France"
+        },
+        "countryiso3code": "FRA",
+        "date": "1994",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "FR",
+          "value": "France"
+        },
+        "countryiso3code": "FRA",
+        "date": "1993",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "FR",
+          "value": "France"
+        },
+        "countryiso3code": "FRA",
+        "date": "1992",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "FR",
+          "value": "France"
+        },
+        "countryiso3code": "FRA",
+        "date": "1991",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "FR",
+          "value": "France"
+        },
+        "countryiso3code": "FRA",
+        "date": "1990",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "FR",
+          "value": "France"
+        },
+        "countryiso3code": "FRA",
+        "date": "1989",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "FR",
+          "value": "France"
+        },
+        "countryiso3code": "FRA",
+        "date": "1988",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "FR",
+          "value": "France"
+        },
+        "countryiso3code": "FRA",
+        "date": "1987",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "FR",
+          "value": "France"
+        },
+        "countryiso3code": "FRA",
+        "date": "1986",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "FR",
+          "value": "France"
+        },
+        "countryiso3code": "FRA",
+        "date": "1985",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "FR",
+          "value": "France"
+        },
+        "countryiso3code": "FRA",
+        "date": "1984",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "FR",
+          "value": "France"
+        },
+        "countryiso3code": "FRA",
+        "date": "1983",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "FR",
+          "value": "France"
+        },
+        "countryiso3code": "FRA",
+        "date": "1982",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "FR",
+          "value": "France"
+        },
+        "countryiso3code": "FRA",
+        "date": "1981",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "FR",
+          "value": "France"
+        },
+        "countryiso3code": "FRA",
+        "date": "1980",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "FR",
+          "value": "France"
+        },
+        "countryiso3code": "FRA",
+        "date": "1979",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "FR",
+          "value": "France"
+        },
+        "countryiso3code": "FRA",
+        "date": "1978",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "FR",
+          "value": "France"
+        },
+        "countryiso3code": "FRA",
+        "date": "1977",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "FR",
+          "value": "France"
+        },
+        "countryiso3code": "FRA",
+        "date": "1976",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "FR",
+          "value": "France"
+        },
+        "countryiso3code": "FRA",
+        "date": "1975",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "FR",
+          "value": "France"
+        },
+        "countryiso3code": "FRA",
+        "date": "1974",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "FR",
+          "value": "France"
+        },
+        "countryiso3code": "FRA",
+        "date": "1973",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "FR",
+          "value": "France"
+        },
+        "countryiso3code": "FRA",
+        "date": "1972",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "FR",
+          "value": "France"
+        },
+        "countryiso3code": "FRA",
+        "date": "1971",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "FR",
+          "value": "France"
+        },
+        "countryiso3code": "FRA",
+        "date": "1970",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "FR",
+          "value": "France"
+        },
+        "countryiso3code": "FRA",
+        "date": "1969",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "FR",
+          "value": "France"
+        },
+        "countryiso3code": "FRA",
+        "date": "1968",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "FR",
+          "value": "France"
+        },
+        "countryiso3code": "FRA",
+        "date": "1967",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "FR",
+          "value": "France"
+        },
+        "countryiso3code": "FRA",
+        "date": "1966",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "FR",
+          "value": "France"
+        },
+        "countryiso3code": "FRA",
+        "date": "1965",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "FR",
+          "value": "France"
+        },
+        "countryiso3code": "FRA",
+        "date": "1964",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "FR",
+          "value": "France"
+        },
+        "countryiso3code": "FRA",
+        "date": "1963",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "FR",
+          "value": "France"
+        },
+        "countryiso3code": "FRA",
+        "date": "1962",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "FR",
+          "value": "France"
+        },
+        "countryiso3code": "FRA",
+        "date": "1961",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "FR",
+          "value": "France"
+        },
+        "countryiso3code": "FRA",
+        "date": "1960",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      }
+    ]
+  },
+  "PER": {
+    "country": "PER",
+    "latest": {
+      "date": "2020",
+      "value": 1119000
+    },
+    "raw": [
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "PE",
+          "value": "Peru"
+        },
+        "countryiso3code": "PER",
+        "date": "2024",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "PE",
+          "value": "Peru"
+        },
+        "countryiso3code": "PER",
+        "date": "2023",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "PE",
+          "value": "Peru"
+        },
+        "countryiso3code": "PER",
+        "date": "2022",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "PE",
+          "value": "Peru"
+        },
+        "countryiso3code": "PER",
+        "date": "2021",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "PE",
+          "value": "Peru"
+        },
+        "countryiso3code": "PER",
+        "date": "2020",
+        "value": 1119000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "PE",
+          "value": "Peru"
+        },
+        "countryiso3code": "PER",
+        "date": "2019",
+        "value": 5275000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "PE",
+          "value": "Peru"
+        },
+        "countryiso3code": "PER",
+        "date": "2018",
+        "value": 5384000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "PE",
+          "value": "Peru"
+        },
+        "countryiso3code": "PER",
+        "date": "2017",
+        "value": 4992000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "PE",
+          "value": "Peru"
+        },
+        "countryiso3code": "PER",
+        "date": "2016",
+        "value": 4718000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "PE",
+          "value": "Peru"
+        },
+        "countryiso3code": "PER",
+        "date": "2015",
+        "value": 4381000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "PE",
+          "value": "Peru"
+        },
+        "countryiso3code": "PER",
+        "date": "2014",
+        "value": 4062000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "PE",
+          "value": "Peru"
+        },
+        "countryiso3code": "PER",
+        "date": "2013",
+        "value": 4010000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "PE",
+          "value": "Peru"
+        },
+        "countryiso3code": "PER",
+        "date": "2012",
+        "value": 3642000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "PE",
+          "value": "Peru"
+        },
+        "countryiso3code": "PER",
+        "date": "2011",
+        "value": 3299000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "PE",
+          "value": "Peru"
+        },
+        "countryiso3code": "PER",
+        "date": "2010",
+        "value": 2948000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "PE",
+          "value": "Peru"
+        },
+        "countryiso3code": "PER",
+        "date": "2009",
+        "value": 2681000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "PE",
+          "value": "Peru"
+        },
+        "countryiso3code": "PER",
+        "date": "2008",
+        "value": 2581000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "PE",
+          "value": "Peru"
+        },
+        "countryiso3code": "PER",
+        "date": "2007",
+        "value": 2451000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "PE",
+          "value": "Peru"
+        },
+        "countryiso3code": "PER",
+        "date": "2006",
+        "value": 2227000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "PE",
+          "value": "Peru"
+        },
+        "countryiso3code": "PER",
+        "date": "2005",
+        "value": 1938000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "PE",
+          "value": "Peru"
+        },
+        "countryiso3code": "PER",
+        "date": "2004",
+        "value": 1650000,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "PE",
+          "value": "Peru"
+        },
+        "countryiso3code": "PER",
+        "date": "2003",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "PE",
+          "value": "Peru"
+        },
+        "countryiso3code": "PER",
+        "date": "2002",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "PE",
+          "value": "Peru"
+        },
+        "countryiso3code": "PER",
+        "date": "2001",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "PE",
+          "value": "Peru"
+        },
+        "countryiso3code": "PER",
+        "date": "2000",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "PE",
+          "value": "Peru"
+        },
+        "countryiso3code": "PER",
+        "date": "1999",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "PE",
+          "value": "Peru"
+        },
+        "countryiso3code": "PER",
+        "date": "1998",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "PE",
+          "value": "Peru"
+        },
+        "countryiso3code": "PER",
+        "date": "1997",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "PE",
+          "value": "Peru"
+        },
+        "countryiso3code": "PER",
+        "date": "1996",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "PE",
+          "value": "Peru"
+        },
+        "countryiso3code": "PER",
+        "date": "1995",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "PE",
+          "value": "Peru"
+        },
+        "countryiso3code": "PER",
+        "date": "1994",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "PE",
+          "value": "Peru"
+        },
+        "countryiso3code": "PER",
+        "date": "1993",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "PE",
+          "value": "Peru"
+        },
+        "countryiso3code": "PER",
+        "date": "1992",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "PE",
+          "value": "Peru"
+        },
+        "countryiso3code": "PER",
+        "date": "1991",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "PE",
+          "value": "Peru"
+        },
+        "countryiso3code": "PER",
+        "date": "1990",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "PE",
+          "value": "Peru"
+        },
+        "countryiso3code": "PER",
+        "date": "1989",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "PE",
+          "value": "Peru"
+        },
+        "countryiso3code": "PER",
+        "date": "1988",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "PE",
+          "value": "Peru"
+        },
+        "countryiso3code": "PER",
+        "date": "1987",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "PE",
+          "value": "Peru"
+        },
+        "countryiso3code": "PER",
+        "date": "1986",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "PE",
+          "value": "Peru"
+        },
+        "countryiso3code": "PER",
+        "date": "1985",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "PE",
+          "value": "Peru"
+        },
+        "countryiso3code": "PER",
+        "date": "1984",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "PE",
+          "value": "Peru"
+        },
+        "countryiso3code": "PER",
+        "date": "1983",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "PE",
+          "value": "Peru"
+        },
+        "countryiso3code": "PER",
+        "date": "1982",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "PE",
+          "value": "Peru"
+        },
+        "countryiso3code": "PER",
+        "date": "1981",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "PE",
+          "value": "Peru"
+        },
+        "countryiso3code": "PER",
+        "date": "1980",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "PE",
+          "value": "Peru"
+        },
+        "countryiso3code": "PER",
+        "date": "1979",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "PE",
+          "value": "Peru"
+        },
+        "countryiso3code": "PER",
+        "date": "1978",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "PE",
+          "value": "Peru"
+        },
+        "countryiso3code": "PER",
+        "date": "1977",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "PE",
+          "value": "Peru"
+        },
+        "countryiso3code": "PER",
+        "date": "1976",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "PE",
+          "value": "Peru"
+        },
+        "countryiso3code": "PER",
+        "date": "1975",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "PE",
+          "value": "Peru"
+        },
+        "countryiso3code": "PER",
+        "date": "1974",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "PE",
+          "value": "Peru"
+        },
+        "countryiso3code": "PER",
+        "date": "1973",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "PE",
+          "value": "Peru"
+        },
+        "countryiso3code": "PER",
+        "date": "1972",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "PE",
+          "value": "Peru"
+        },
+        "countryiso3code": "PER",
+        "date": "1971",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "PE",
+          "value": "Peru"
+        },
+        "countryiso3code": "PER",
+        "date": "1970",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "PE",
+          "value": "Peru"
+        },
+        "countryiso3code": "PER",
+        "date": "1969",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "PE",
+          "value": "Peru"
+        },
+        "countryiso3code": "PER",
+        "date": "1968",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "PE",
+          "value": "Peru"
+        },
+        "countryiso3code": "PER",
+        "date": "1967",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "PE",
+          "value": "Peru"
+        },
+        "countryiso3code": "PER",
+        "date": "1966",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "PE",
+          "value": "Peru"
+        },
+        "countryiso3code": "PER",
+        "date": "1965",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "PE",
+          "value": "Peru"
+        },
+        "countryiso3code": "PER",
+        "date": "1964",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "PE",
+          "value": "Peru"
+        },
+        "countryiso3code": "PER",
+        "date": "1963",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "PE",
+          "value": "Peru"
+        },
+        "countryiso3code": "PER",
+        "date": "1962",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "PE",
+          "value": "Peru"
+        },
+        "countryiso3code": "PER",
+        "date": "1961",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      },
+      {
+        "indicator": {
+          "id": "ST.INT.ARVL",
+          "value": "International tourism, number of arrivals"
+        },
+        "country": {
+          "id": "PE",
+          "value": "Peru"
+        },
+        "countryiso3code": "PER",
+        "date": "1960",
+        "value": null,
+        "unit": "",
+        "obs_status": "",
+        "decimal": 0
+      }
+    ]
+  }
+}

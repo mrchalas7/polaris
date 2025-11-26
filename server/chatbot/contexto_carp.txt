@@ -1,0 +1,34 @@
+CONTEXTO DEL SISTEMA SENTINEL (CARP - COMISIÓN DE REFORMA POLICIAL)
+UBICACIÓN: REPÚBLICA DOMINICANA
+
+1. VISIÓN GENERAL
+Sentinel es la plataforma de "Policía 4.0" diseñada para la Reforma Policial Dominicana. A diferencia de los sistemas actuales (basados en reportes escritos, burocracia reactiva y datos fragmentados), Sentinel ofrece auditoría en tiempo real, visualización de uso de fuerza y análisis predictivo de integridad.
+
+2. DIFERENCIADORES CLAVE (LO QUE SENTINEL HACE Y LOS SISTEMAS ACTUALES NO)
+
+A. ANÁLISIS DE CONTINUUM DE FUERZA EN TIEMPO REAL
+- SISTEMA ACTUAL: Reportes escritos a posteriori ("El oficial reporta que usó su arma..."). Subjetivo y difícil de reconstruir.
+- SENTINEL: "Force Timeline". Visualiza segundo a segundo la interacción. Detecta automáticamente "Saltos de Protocolo" (ej. pasar de comando verbal a disparo sin pasos intermedios).
+- VALOR: Evidencia objetiva inmediata para proteger al ciudadano (abuso) y al oficial (falsas acusaciones).
+
+B. PERFIL DE INTEGRIDAD DINÁMICO (INTEGRITY GRID)
+- SISTEMA ACTUAL: Hoja de vida estática en recursos humanos. Las quejas se archivan en carpetas físicas o sistemas aislados.
+- SENTINEL: Scoring de integridad en tiempo real (0-100%). Cruza automáticamente quejas ciudadanas, uso de fuerza y evaluaciones psicológicas.
+- VALOR: Alerta temprana. Identifica oficiales en riesgo de conducta indebida ANTES de que ocurra una tragedia.
+
+C. AUDITORÍA IA DE ASUNTOS INTERNOS
+- SISTEMA ACTUAL: Investigaciones humanas que toman meses. Burocracia lenta.
+- SENTINEL: Un "Auditor IA" que revisa miles de reportes al instante buscando patrones de abuso o corrupción en unidades específicas (ej. "La unidad Lince del Distrito Nacional reporta 40% más uso de fuerza que el promedio").
+
+D. TRANSPARENCIA RADICAL CIUDADANA
+- SISTEMA ACTUAL: Opacidad. El ciudadano no sabe qué pasa con su denuncia.
+- SENTINEL: Expediente Digital accesible. Trazabilidad total de cada interacción policial.
+
+3. TERMINOLOGÍA TÉCNICA
+- "Protocol Violation Flag": Alerta automática de violación de derechos humanos.
+- "Bodycam Sync": Sincronización de video con el reporte digital.
+- "Predictive Policing (Internal)": Predicción de mala conducta interna, no solo de crimen externo.
+
+4. CONTEXTO DOMINICANO
+- Enfocado en unidades como LINCE, SWAT, DICRIM y Policía Preventiva.
+- Aborda problemas locales: "Mano dura", macuteo, falta de confianza ciudadana.

@@ -1,0 +1,10 @@
+*{box-sizing:border-box;font-family:Inter, system-ui, Arial, sans-serif}
+body{background:#f5f7fb;color:#0b1220;margin:0;padding:24px}
+main{max-width:900px;margin:0 auto}
+#chat{margin-top:18px}
+#history{height:320px;overflow:auto;border:1px solid #e2e8f0;padding:12px;background:#fff}
+.msg.user{color:#0b72ff}
+.msg.assistant{color:#0b1220}
+form{display:flex;gap:8px;margin-top:8px}
+input#input{flex:1;padding:8px}
+button{padding:8px 12px}

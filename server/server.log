@@ -1,0 +1,4 @@
+Loaded Polaris context from /Users/jaimeadolfochalasminaya/casa/polaris-ecosystem/server/chatbot/contexto_polaris.txt
+Gemini proxy listening on port 5002 (IPv4)
+Using custom context: contexto_onu_turismo.txt
+[0mPOST /api/chat [32m200[0m 4474.957 ms - 5582[0m
